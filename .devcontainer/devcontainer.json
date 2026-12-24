@@ -1,0 +1,52 @@
+{
+  "name": "Isfahan Project — Browser & Agent Workbench",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.12"
+    },
+    "ghcr.io/devcontainers/features/go:1": {
+      "version": "1.24"
+    },
+    "ghcr.io/devcontainers/features/rust:1": {},
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "21",
+      "installMaven": true,
+      "installGradle": true
+    },
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "moby": true
+    }
+  },
+  "mounts": [
+    "source=isfahan-agent-workbench,target=/workspaces/.isfahan-agent-workbench,type=volume"
+  ],
+  "containerEnv": {
+    "ISFAHAN_WORKBENCH": "/workspaces/.isfahan-agent-workbench"
+  },
+  "remoteUser": "vscode",
+  "forwardPorts": [4173],
+  "portsAttributes": {
+    "4173": {
+      "label": "Isfahan project — local preview",
+      "onAutoForward": "openPreview",
+      "visibility": "private"
+    }
+  },
+  "postCreateCommand": "npm ci && npx playwright install --with-deps chromium && mkdir -p \"$ISFAHAN_WORKBENCH/repos\" \"$ISFAHAN_WORKBENCH/skills\"",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-playwright.playwright",
+        "GitHub.vscode-pull-request-github",
+        "ms-python.python",
+        "ms-azuretools.vscode-docker"
+      ],
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "playwright.reuseBrowser": false
+      }
+    }
+  }
+}

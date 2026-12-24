@@ -1,0 +1,952 @@
+{
+  "home-cold": {
+    "screenReadyMs": 1828,
+    "settledMs": 3653,
+    "imageRequests": 14,
+    "imageWireBytes": 323279,
+    "oversizedImages": [
+      {
+        "src": "hero.webp",
+        "naturalWidth": 199,
+        "cssWidth": 38,
+        "density": 2.62
+      },
+      {
+        "src": "chest.webp",
+        "naturalWidth": 228,
+        "cssWidth": 34,
+        "density": 3.35
+      },
+      {
+        "src": "chest.webp",
+        "naturalWidth": 228,
+        "cssWidth": 22,
+        "density": 5.18
+      },
+      {
+        "src": "trophy.webp",
+        "naturalWidth": 246,
+        "cssWidth": 46,
+        "density": 2.67
+      },
+      {
+        "src": "p_sio.webp",
+        "naturalWidth": 420,
+        "cssWidth": 44,
+        "density": 4.77
+      },
+      {
+        "src": "p_chehel.webp",
+        "naturalWidth": 420,
+        "cssWidth": 44,
+        "density": 4.77
+      },
+      {
+        "src": "p_imam.webp",
+        "naturalWidth": 420,
+        "cssWidth": 64,
+        "density": 3.28
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 52,
+        "density": 4.04
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 52,
+        "density": 4.04
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 52,
+        "density": 4.04
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 52,
+        "density": 4.04
+      },
+      {
+        "src": "p_imam.webp",
+        "naturalWidth": 420,
+        "cssWidth": 166,
+        "density": 1.27
+      },
+      {
+        "src": "chest.webp",
+        "naturalWidth": 228,
+        "cssWidth": 24,
+        "density": 4.75
+      },
+      {
+        "src": "p_chehel.webp",
+        "naturalWidth": 420,
+        "cssWidth": 166,
+        "density": 1.27
+      },
+      {
+        "src": "chest.webp",
+        "naturalWidth": 228,
+        "cssWidth": 24,
+        "density": 4.75
+      },
+      {
+        "src": "p_chehel.webp",
+        "naturalWidth": 420,
+        "cssWidth": 166,
+        "density": 1.27
+      },
+      {
+        "src": "chest.webp",
+        "naturalWidth": 228,
+        "cssWidth": 24,
+        "density": 4.75
+      },
+      {
+        "src": "chest.webp",
+        "naturalWidth": 228,
+        "cssWidth": 24,
+        "density": 4.75
+      },
+      {
+        "src": "p_khaju.webp",
+        "naturalWidth": 420,
+        "cssWidth": 166,
+        "density": 1.27
+      },
+      {
+        "src": "chest.webp",
+        "naturalWidth": 228,
+        "cssWidth": 24,
+        "density": 4.75
+      },
+      {
+        "src": "p_chehel.webp",
+        "naturalWidth": 420,
+        "cssWidth": 166,
+        "density": 1.27
+      },
+      {
+        "src": "chest.webp",
+        "naturalWidth": 228,
+        "cssWidth": 24,
+        "density": 4.75
+      },
+      {
+        "src": "chest.webp",
+        "naturalWidth": 228,
+        "cssWidth": 24,
+        "density": 4.75
+      },
+      {
+        "src": "p_imam.webp",
+        "naturalWidth": 420,
+        "cssWidth": 166,
+        "density": 1.27
+      },
+      {
+        "src": "chest.webp",
+        "naturalWidth": 228,
+        "cssWidth": 24,
+        "density": 4.75
+      }
+    ],
+    "images": [
+      {
+        "file": "svg%3E",
+        "bytes": 0,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "hero.webp",
+        "bytes": 14330,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "chest.webp",
+        "bytes": 14780,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "p_sio.webp",
+        "bytes": 13714,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "trophy.webp",
+        "bytes": 13652,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "combat-golem.webp",
+        "bytes": 19036,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "combat-archer.webp",
+        "bytes": 12494,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "combat-mage.webp",
+        "bytes": 15166,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "p_chehel.webp",
+        "bytes": 14538,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "p_imam.webp",
+        "bytes": 22196,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "p_bazaar.webp",
+        "bytes": 22354,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "p_khaju.webp",
+        "bytes": 14150,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "p_vank.webp",
+        "bytes": 21680,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "combat-arena.webp",
+        "bytes": 125189,
+        "status": 200,
+        "error": null
+      }
+    ],
+    "webVitals": {
+      "lcpMs": 1812,
+      "cls": 0.00034,
+      "fcpMs": 1004
+    }
+  },
+  "city": {
+    "screenReadyMs": 1347,
+    "settledMs": 1347,
+    "imageRequests": 1,
+    "imageWireBytes": 209909,
+    "oversizedImages": [
+      {
+        "src": "hero.webp",
+        "naturalWidth": 199,
+        "cssWidth": 38,
+        "density": 2.62
+      },
+      {
+        "src": "hero.webp",
+        "naturalWidth": 199,
+        "cssWidth": 42,
+        "density": 2.37
+      }
+    ],
+    "images": [
+      {
+        "file": "map.webp",
+        "bytes": 209909,
+        "status": 200,
+        "error": null
+      }
+    ]
+  },
+  "base": {
+    "screenReadyMs": 280,
+    "settledMs": 281,
+    "imageRequests": 8,
+    "imageWireBytes": 141844,
+    "oversizedImages": [
+      {
+        "src": "hero.webp",
+        "naturalWidth": 199,
+        "cssWidth": 38,
+        "density": 2.62
+      },
+      {
+        "src": "chest.webp",
+        "naturalWidth": 228,
+        "cssWidth": 50,
+        "density": 2.28
+      }
+    ],
+    "images": [
+      {
+        "file": "tree.webp",
+        "bytes": 6516,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "guard-tower-level-01.webp",
+        "bytes": 12868,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "garden-pool-level-01.webp",
+        "bytes": 20286,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "gold-vault-level-01.webp",
+        "bytes": 17370,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "turquoise-mine-level-01.webp",
+        "bytes": 19624,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "ruler-hall-level-01.webp",
+        "bytes": 19808,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "partner-bazaar-level-01.webp",
+        "bytes": 22446,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "trade-caravanserai-level-01.webp",
+        "bytes": 22926,
+        "status": 200,
+        "error": null
+      }
+    ]
+  },
+  "battle": {
+    "screenReadyMs": 1879,
+    "settledMs": 1879,
+    "imageRequests": 7,
+    "imageWireBytes": 205425,
+    "oversizedImages": [
+      {
+        "src": "hero.webp",
+        "naturalWidth": 199,
+        "cssWidth": 38,
+        "density": 2.62
+      },
+      {
+        "src": "trophy.webp",
+        "naturalWidth": 246,
+        "cssWidth": 64,
+        "density": 1.92
+      },
+      {
+        "src": "combat-golem.webp",
+        "naturalWidth": 250,
+        "cssWidth": 72,
+        "density": 1.74
+      },
+      {
+        "src": "th.webp",
+        "naturalWidth": 1286,
+        "cssWidth": 72,
+        "density": 8.93
+      },
+      {
+        "src": "chest.webp",
+        "naturalWidth": 228,
+        "cssWidth": 56,
+        "density": 2.04
+      },
+      {
+        "src": "combat-guard.webp",
+        "naturalWidth": 250,
+        "cssWidth": 70,
+        "density": 1.8
+      },
+      {
+        "src": "combat-archer.webp",
+        "naturalWidth": 200,
+        "cssWidth": 70,
+        "density": 1.44
+      },
+      {
+        "src": "combat-golem.webp",
+        "naturalWidth": 250,
+        "cssWidth": 70,
+        "density": 1.8
+      },
+      {
+        "src": "combat-mage.webp",
+        "naturalWidth": 226,
+        "cssWidth": 70,
+        "density": 1.63
+      },
+      {
+        "src": "combat-meteor.webp",
+        "naturalWidth": 231,
+        "cssWidth": 70,
+        "density": 1.66
+      },
+      {
+        "src": "combat-ballista.webp",
+        "naturalWidth": 250,
+        "cssWidth": 70,
+        "density": 1.8
+      },
+      {
+        "src": "combat-scouts.webp",
+        "naturalWidth": 250,
+        "cssWidth": 70,
+        "density": 1.8
+      },
+      {
+        "src": "combat-frost.webp",
+        "naturalWidth": 231,
+        "cssWidth": 70,
+        "density": 1.66
+      },
+      {
+        "src": "combat-guard.webp",
+        "naturalWidth": 250,
+        "cssWidth": 70,
+        "density": 1.8
+      },
+      {
+        "src": "combat-mage.webp",
+        "naturalWidth": 226,
+        "cssWidth": 70,
+        "density": 1.63
+      },
+      {
+        "src": "combat-archer.webp",
+        "naturalWidth": 200,
+        "cssWidth": 70,
+        "density": 1.44
+      },
+      {
+        "src": "combat-frost.webp",
+        "naturalWidth": 231,
+        "cssWidth": 70,
+        "density": 1.66
+      }
+    ],
+    "images": [
+      {
+        "file": "th.webp",
+        "bytes": 119075,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "chop-card.webp",
+        "bytes": 22632,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "combat-guard.webp",
+        "bytes": 17620,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "combat-meteor.webp",
+        "bytes": 6418,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "combat-ballista.webp",
+        "bytes": 13406,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "combat-scouts.webp",
+        "bytes": 13682,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "combat-frost.webp",
+        "bytes": 12592,
+        "status": 200,
+        "error": null
+      }
+    ]
+  },
+  "menu": {
+    "screenReadyMs": 59,
+    "settledMs": 60,
+    "imageRequests": 0,
+    "imageWireBytes": 0,
+    "oversizedImages": [
+      {
+        "src": "hero.webp",
+        "naturalWidth": 199,
+        "cssWidth": 38,
+        "density": 2.62
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 58,
+        "density": 3.62
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 58,
+        "density": 3.62
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 58,
+        "density": 3.62
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 58,
+        "density": 3.62
+      }
+    ],
+    "images": []
+  },
+  "digitalMenu": {
+    "screenReadyMs": 491,
+    "settledMs": 491,
+    "imageRequests": 0,
+    "imageWireBytes": 0,
+    "oversizedImages": [
+      {
+        "src": "hero.webp",
+        "naturalWidth": 199,
+        "cssWidth": 38,
+        "density": 2.62
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 58,
+        "density": 3.62
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 58,
+        "density": 3.62
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 58,
+        "density": 3.62
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 58,
+        "density": 3.62
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 66,
+        "density": 3.18
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 66,
+        "density": 3.18
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 66,
+        "density": 3.18
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 66,
+        "density": 3.18
+      },
+      {
+        "src": "p_bazaar.webp",
+        "naturalWidth": 420,
+        "cssWidth": 66,
+        "density": 3.18
+      }
+    ],
+    "images": []
+  },
+  "chop": {
+    "screenReadyMs": 809,
+    "settledMs": 8810,
+    "imageRequests": 5,
+    "imageWireBytes": 303997,
+    "oversizedImages": [
+      {
+        "src": "hero.webp",
+        "naturalWidth": 199,
+        "cssWidth": 38,
+        "density": 2.62
+      },
+      {
+        "src": "trophy.webp",
+        "naturalWidth": 246,
+        "cssWidth": 64,
+        "density": 1.92
+      },
+      {
+        "src": "combat-golem.webp",
+        "naturalWidth": 250,
+        "cssWidth": 72,
+        "density": 1.74
+      },
+      {
+        "src": "th.webp",
+        "naturalWidth": 1286,
+        "cssWidth": 72,
+        "density": 8.93
+      },
+      {
+        "src": "chest.webp",
+        "naturalWidth": 228,
+        "cssWidth": 56,
+        "density": 2.04
+      },
+      {
+        "src": "combat-guard.webp",
+        "naturalWidth": 250,
+        "cssWidth": 70,
+        "density": 1.8
+      },
+      {
+        "src": "combat-archer.webp",
+        "naturalWidth": 200,
+        "cssWidth": 70,
+        "density": 1.44
+      },
+      {
+        "src": "combat-golem.webp",
+        "naturalWidth": 250,
+        "cssWidth": 70,
+        "density": 1.8
+      },
+      {
+        "src": "combat-mage.webp",
+        "naturalWidth": 226,
+        "cssWidth": 70,
+        "density": 1.63
+      },
+      {
+        "src": "combat-meteor.webp",
+        "naturalWidth": 231,
+        "cssWidth": 70,
+        "density": 1.66
+      },
+      {
+        "src": "combat-ballista.webp",
+        "naturalWidth": 250,
+        "cssWidth": 70,
+        "density": 1.8
+      },
+      {
+        "src": "combat-scouts.webp",
+        "naturalWidth": 250,
+        "cssWidth": 70,
+        "density": 1.8
+      },
+      {
+        "src": "combat-frost.webp",
+        "naturalWidth": 231,
+        "cssWidth": 70,
+        "density": 1.66
+      },
+      {
+        "src": "combat-guard.webp",
+        "naturalWidth": 250,
+        "cssWidth": 70,
+        "density": 1.8
+      },
+      {
+        "src": "combat-mage.webp",
+        "naturalWidth": 226,
+        "cssWidth": 70,
+        "density": 1.63
+      },
+      {
+        "src": "combat-archer.webp",
+        "naturalWidth": 200,
+        "cssWidth": 70,
+        "density": 1.44
+      },
+      {
+        "src": "combat-frost.webp",
+        "naturalWidth": 231,
+        "cssWidth": 70,
+        "density": 1.66
+      }
+    ],
+    "images": [
+      {
+        "file": "tree.svg",
+        "bytes": 3700,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "sun.svg",
+        "bytes": 601,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "moon-cloud.svg",
+        "bytes": 934,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "karate-kick.webp",
+        "bytes": 170765,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "karate-man.webp",
+        "bytes": 127997,
+        "status": 200,
+        "error": null
+      }
+    ]
+  },
+  "arena-start": {
+    "screenReadyMs": 1698,
+    "settledMs": 1699,
+    "imageRequests": 9,
+    "imageWireBytes": 185002,
+    "oversizedImages": [
+      {
+        "src": "hero.webp",
+        "naturalWidth": 199,
+        "cssWidth": 38,
+        "density": 2.62
+      },
+      {
+        "src": "trophy.webp",
+        "naturalWidth": 246,
+        "cssWidth": 64,
+        "density": 1.92
+      },
+      {
+        "src": "combat-golem.webp",
+        "naturalWidth": 250,
+        "cssWidth": 72,
+        "density": 1.74
+      },
+      {
+        "src": "th.webp",
+        "naturalWidth": 1286,
+        "cssWidth": 72,
+        "density": 8.93
+      },
+      {
+        "src": "chest.webp",
+        "naturalWidth": 228,
+        "cssWidth": 56,
+        "density": 2.04
+      },
+      {
+        "src": "combat-guard.webp",
+        "naturalWidth": 250,
+        "cssWidth": 70,
+        "density": 1.8
+      },
+      {
+        "src": "combat-archer.webp",
+        "naturalWidth": 200,
+        "cssWidth": 70,
+        "density": 1.44
+      },
+      {
+        "src": "combat-golem.webp",
+        "naturalWidth": 250,
+        "cssWidth": 70,
+        "density": 1.8
+      },
+      {
+        "src": "combat-mage.webp",
+        "naturalWidth": 226,
+        "cssWidth": 70,
+        "density": 1.63
+      },
+      {
+        "src": "combat-meteor.webp",
+        "naturalWidth": 231,
+        "cssWidth": 70,
+        "density": 1.66
+      },
+      {
+        "src": "combat-ballista.webp",
+        "naturalWidth": 250,
+        "cssWidth": 70,
+        "density": 1.8
+      },
+      {
+        "src": "combat-scouts.webp",
+        "naturalWidth": 250,
+        "cssWidth": 70,
+        "density": 1.8
+      },
+      {
+        "src": "combat-frost.webp",
+        "naturalWidth": 231,
+        "cssWidth": 70,
+        "density": 1.66
+      },
+      {
+        "src": "combat-guard.webp",
+        "naturalWidth": 250,
+        "cssWidth": 70,
+        "density": 1.8
+      },
+      {
+        "src": "combat-mage.webp",
+        "naturalWidth": 226,
+        "cssWidth": 70,
+        "density": 1.63
+      },
+      {
+        "src": "combat-archer.webp",
+        "naturalWidth": 200,
+        "cssWidth": 70,
+        "density": 1.44
+      },
+      {
+        "src": "combat-frost.webp",
+        "naturalWidth": 231,
+        "cssWidth": 70,
+        "density": 1.66
+      },
+      {
+        "src": "combat-guard.webp",
+        "naturalWidth": 250,
+        "cssWidth": 80,
+        "density": 1.56
+      },
+      {
+        "src": "combat-golem.webp",
+        "naturalWidth": 250,
+        "cssWidth": 80,
+        "density": 1.56
+      },
+      {
+        "src": "combat-mage.webp",
+        "naturalWidth": 226,
+        "cssWidth": 80,
+        "density": 1.41
+      },
+      {
+        "src": "combat-meteor.webp",
+        "naturalWidth": 231,
+        "cssWidth": 34,
+        "density": 3.4
+      }
+    ],
+    "images": [
+      {
+        "file": "tower.webp",
+        "bytes": 14588,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "vault.webp",
+        "bytes": 20486,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "camp.webp",
+        "bytes": 21322,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "mine.webp",
+        "bytes": 20526,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "bazaar.webp",
+        "bytes": 17340,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "fountain.webp",
+        "bytes": 20680,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "rubble-watchtower.webp",
+        "bytes": 23830,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "rubble-ruler-hall.webp",
+        "bytes": 22400,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "rubble-watchtower.webp",
+        "bytes": 23830,
+        "status": 200,
+        "error": null
+      }
+    ]
+  },
+  "summary": {
+    "totalImageRequests": 44,
+    "totalImageWireBytes": 1369456,
+    "totalImageWireKiB": 1337.4,
+    "totalOversizedChecks": 99,
+    "failedImages": 0,
+    "pageErrors": [],
+    "distSha256": "cdbd0aa0ea17"
+  }
+}

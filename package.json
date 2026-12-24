@@ -1,0 +1,33 @@
+{
+  "name": "isfahan-cityplay",
+  "version": "10.1.0",
+  "private": true,
+  "description": "اصفهان — شهر قابل بازی؛ اپلیکیشن وب ماژولار، کشف شهر، نبرد و منوی دیجیتال",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "lint": "eslint src scripts tests",
+    "test": "node --test tests/unit/*.test.mjs",
+    "test:e2e": "node tests/e2e/smoke.mjs && node tests/e2e/auto-update.mjs",
+    "browser:install": "playwright install chromium",
+    "browser:inspect": "node scripts/browser-inspect.mjs",
+    "toolbox": "node scripts/workbench.mjs",
+    "polaris:test": "python3 -m unittest discover -s polaris-agent-optimization/tests -v",
+    "polaris:benchmark": "python3 polaris-agent-optimization/benchmarks/run_benchmark.py",
+    "check": "npm run lint && npm test && npm run build && npm run test:e2e && npm run polaris:test"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "eslint": "10.16.0",
+    "globals": "17.15.0",
+    "jsqr": "1.4.0",
+    "playwright": "^1.65.2",
+    "playwright-core": "1.65.2",
+    "sharp": "^0.35.6"
+  }
+}

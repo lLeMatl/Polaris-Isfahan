@@ -1,0 +1,171 @@
+{
+  "generated_at_utc": "2026-12-06T12:26:04.927349+00:00",
+  "scope": "same fixed five tasks; baseline = all tracked text files in pre-change Git HEAD 0cfaaa7daea29787a7692a8cffebe3ad41b2104d; optimized = explicit task file set plus mandatory root instructions (and AIPC policies when relevant)",
+  "metrics_measured": [
+    "tracked file count",
+    "UTF-8 byte count",
+    "local selector runtime",
+    "focused verification test result/runtime"
+  ],
+  "focused_verification_success_rate_percent": 100.0,
+  "focused_verification_suites_passed": 5,
+  "focused_verification_suites_total": 5,
+  "metrics_unavailable_not_estimated": [
+    "model input/output tokens",
+    "model requests",
+    "API cost",
+    "end-to-end agent time",
+    "task completion accuracy",
+    "tool read counts across a model run"
+  ],
+  "source_data": "benchmarks/tasks.json",
+  "results": [
+    {
+      "id": "simple-agent-onboarding",
+      "complexity": "simple",
+      "baseline_candidate_files": 142,
+      "selected_files": 5,
+      "baseline_candidate_bytes": 1481548,
+      "selected_context_bytes": 42700,
+      "file_count_reduction_percent": 96.48,
+      "byte_reduction_percent": 97.12,
+      "selector_tool_runtime_ms": 5.641,
+      "focused_verification": {
+        "command": [
+          "node",
+          ".agent-intelligence/scripts/validate.mjs"
+        ],
+        "exit_code": 0,
+        "runtime_ms": 37.94,
+        "passed": true
+      },
+      "missing_task_files": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "model_requests": null,
+      "end_to_end_agent_time": null,
+      "completion_accuracy": null
+    },
+    {
+      "id": "css-responsive-fix",
+      "complexity": "medium",
+      "baseline_candidate_files": 142,
+      "selected_files": 18,
+      "baseline_candidate_bytes": 1481548,
+      "selected_context_bytes": 295204,
+      "file_count_reduction_percent": 87.32,
+      "byte_reduction_percent": 80.07,
+      "selector_tool_runtime_ms": 4.905,
+      "focused_verification": {
+        "command": [
+          "node",
+          "--test",
+          "tests/unit/css-cascade.test.mjs"
+        ],
+        "exit_code": 0,
+        "runtime_ms": 156.025,
+        "passed": true,
+        "tests": 2,
+        "passed_tests": 2,
+        "failed_tests": 0
+      },
+      "missing_task_files": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "model_requests": null,
+      "end_to_end_agent_time": null,
+      "completion_accuracy": null
+    },
+    {
+      "id": "state-migration",
+      "complexity": "medium",
+      "baseline_candidate_files": 142,
+      "selected_files": 5,
+      "baseline_candidate_bytes": 1481548,
+      "selected_context_bytes": 26426,
+      "file_count_reduction_percent": 96.48,
+      "byte_reduction_percent": 98.22,
+      "selector_tool_runtime_ms": 4.858,
+      "focused_verification": {
+        "command": [
+          "node",
+          "--test",
+          "tests/unit/store.test.mjs",
+          "tests/unit/data-integrity.test.mjs"
+        ],
+        "exit_code": 0,
+        "runtime_ms": 175.453,
+        "passed": true,
+        "tests": 6,
+        "passed_tests": 6,
+        "failed_tests": 0
+      },
+      "missing_task_files": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "model_requests": null,
+      "end_to_end_agent_time": null,
+      "completion_accuracy": null
+    },
+    {
+      "id": "image-pipeline-regression",
+      "complexity": "complex",
+      "baseline_candidate_files": 142,
+      "selected_files": 7,
+      "baseline_candidate_bytes": 1481548,
+      "selected_context_bytes": 89052,
+      "file_count_reduction_percent": 95.07,
+      "byte_reduction_percent": 93.99,
+      "selector_tool_runtime_ms": 4.941,
+      "focused_verification": {
+        "command": [
+          "node",
+          "--test",
+          "tests/unit/image-pipeline.test.mjs"
+        ],
+        "exit_code": 0,
+        "runtime_ms": 146.288,
+        "passed": true,
+        "tests": 2,
+        "passed_tests": 2,
+        "failed_tests": 0
+      },
+      "missing_task_files": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "model_requests": null,
+      "end_to_end_agent_time": null,
+      "completion_accuracy": null
+    },
+    {
+      "id": "silent-update-security",
+      "complexity": "critical",
+      "baseline_candidate_files": 142,
+      "selected_files": 7,
+      "baseline_candidate_bytes": 1481548,
+      "selected_context_bytes": 86327,
+      "file_count_reduction_percent": 95.07,
+      "byte_reduction_percent": 94.17,
+      "selector_tool_runtime_ms": 4.965,
+      "focused_verification": {
+        "command": [
+          "node",
+          "--test",
+          "tests/unit/image-pipeline.test.mjs"
+        ],
+        "exit_code": 0,
+        "runtime_ms": 146.132,
+        "passed": true,
+        "tests": 2,
+        "passed_tests": 2,
+        "failed_tests": 0
+      },
+      "missing_task_files": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "model_requests": null,
+      "end_to_end_agent_time": null,
+      "completion_accuracy": null
+    }
+  ]
+}
