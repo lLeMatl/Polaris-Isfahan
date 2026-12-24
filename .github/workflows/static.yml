@@ -1,0 +1,151 @@
+name: Test & Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Restore image pipeline cache
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: img-pipeline-v1-${{ runner.os }}-${{ hashFiles('package-lock.json', 'scripts/optimize-images.mjs', 'assets/**') }}
+          restore-keys: |
+            img-pipeline-v1-${{ runner.os }}-
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint & unit tests
+        run: |
+          npm run lint
+          npm test
+
+      - name: Build production site
+        env:
+          SITE_URL: https://lLeMatl.github.io/Polaris-Isfahan/
+        run: npm run build
+
+      - name: Check initial payload budget
+        run: |
+          node --input-type=module -e '
+            import fs from "node:fs";
+            const html = fs.readFileSync("dist/index.html", "utf8");
+            if (Buffer.byteLength(html) > 20000) throw new Error("index.html exceeded 20 KB budget");
+            if (html.includes("srcdoc=") || /base64,[A-Za-z0-9+/=]{5000,}/.test(html)) {
+              throw new Error("Monolithic inline payload detected in dist/index.html");
+            }
+            for (const page of ["dist/index.html", "dist/chop.html", "dist/admin-panel.html", "dist/sw.js", "dist/version.json", "dist/.nojekyll"]) {
+              if (!fs.existsSync(page)) throw new Error(`Missing build output: ${page}`);
+            }
+            console.log("Payload budget OK:", Buffer.byteLength(html), "bytes");
+          '
+
+      - name: Install Chromium for E2E
+        run: npx playwright install --with-deps chromium
+
+      - name: Browser E2E (smoke + atomic silent auto-update)
+        run: |
+          export CHROMIUM_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          echo "Using browser: ${CHROMIUM_PATH}"
+          for suite in smoke auto-update; do
+            if ! node "tests/e2e/${suite}.mjs" > "/tmp/e2e-${suite}.log" 2>&1; then
+              cat "/tmp/e2e-${suite}.log"
+              {
+                echo "### E2E ${suite} failed"
+                echo '```'
+                tail -n 30 "/tmp/e2e-${suite}.log"
+                echo '```'
+              } >> "$GITHUB_STEP_SUMMARY"
+              printf '::error title=E2E %s failed::%s\n' "$suite" "$(tail -n 12 "/tmp/e2e-${suite}.log" | sed -e 's/%/%25/g' -e 's/\r/%0D/g' -e ':a;N;$!ba;s/\n/%0A/g' | cut -c1-3500)"
+              exit 1
+            fi
+            cat "/tmp/e2e-${suite}.log"
+          done
+
+      - name: Upload verified build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: verified-dist-${{ github.event.pull_request.head.sha || github.sha }}
+          path: dist
+          retention-days: 1
+          if-no-files-found: error
+
+  deploy:
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch')
+    needs: verify-and-build
+    permissions:
+      contents: read
+      pull-requests: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        if: github.event_name == 'push'
+        uses: actions/checkout@v6
+
+      - name: Ensure push comes from a merged pull request
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          PR_NUM="$(git show -s --format=%s "${HEAD_SHA}" | sed -nE 's/^Merge pull request #([0-9]+) from .*/\1/p')"
+          if [ -n "${PR_NUM}" ]; then
+            MERGED_AT="$(gh api "repos/${{ github.repository }}/pulls/${PR_NUM}" --jq '.merged_at // empty')"
+            [ -n "${MERGED_AT}" ] && MERGED_COUNT=1 || MERGED_COUNT=0
+          else
+            MERGED_COUNT="$(gh api "repos/${{ github.repository }}/commits/${HEAD_SHA}/pulls" \
+              --jq '[.[] | select(.merged_at != null)] | length')"
+          fi
+          if [ "${MERGED_COUNT:-0}" -lt 1 ]; then
+            echo "::error::Direct push to main is not deployed automatically. Merge a pull request (or use workflow_dispatch)."
+            exit 1
+          fi
+          echo "Verified: ${HEAD_SHA} belongs to a merged pull request."
+
+      - name: Download verified build artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: verified-dist-${{ github.sha }}
+          path: dist
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v6
+        with:
+          enablement: true
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

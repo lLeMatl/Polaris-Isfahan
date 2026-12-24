@@ -1,0 +1,6 @@
+---
+description: Mandatory safe environment, network, browser, and execution recovery for this repository
+alwaysApply: true
+---
+
+Before any repository task, follow [AGENTS.md](../../AGENTS.md) and [AUTONOMOUS-RECOVERY-PROTOCOL.md](../../AUTONOMOUS-RECOVERY-PROTOCOL.md). Diagnose blockers, inspect existing capabilities, compare genuinely viable safe alternatives, execute and test the selected path, and report verified outcomes. Never bypass sandbox, network, security, permission, or branch-protection controls.

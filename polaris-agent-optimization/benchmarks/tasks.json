@@ -1,0 +1,10 @@
+{
+  "method": "Five fixed repository tasks; optimized paths are explicit and task-scoped. Baseline is all tracked text files in pre-change Git HEAD. This measures file/byte context surface, not an agent completion run.",
+  "tasks": [
+    {"id": "simple-agent-onboarding", "complexity": "simple", "task": "find agent startup instructions and project rules", "files": ["AGENTS.md", "AUTONOMOUS-RECOVERY-PROTOCOL.md"], "verification": ["npm", "run", "lint"]},
+    {"id": "css-responsive-fix", "complexity": "medium", "task": "fix responsive CSS layout and verify cascade", "files": ["AGENTS.md", "src/styles/08-responsive-overrides.css", "src/styles/index.css", "tests/unit/css-cascade.test.mjs"], "verification": ["node", "--test", "tests/unit/css-cascade.test.mjs"]},
+    {"id": "state-migration", "complexity": "medium", "task": "debug saved profile normalization and schema migration", "files": ["AGENTS.md", "src/state/store.js", "src/state/store-keys.js", "tests/unit/store.test.mjs", "tests/unit/data-integrity.test.mjs"], "verification": ["node", "--test", "tests/unit/store.test.mjs", "tests/unit/data-integrity.test.mjs"]},
+    {"id": "image-pipeline-regression", "complexity": "complex", "task": "optimize image pipeline and inspect measured performance regression", "files": ["AGENTS.md", "src/shared/image.js", "src/data/assets.js", "src/data/image-manifest.js", "scripts/optimize-images.mjs", "tests/perf/image-benchmark.mjs", "docs/PERFORMANCE.md"], "verification": ["node", "--test", "tests/unit/image-pipeline.test.mjs"]},
+    {"id": "silent-update-security", "complexity": "critical", "task": "verify safe atomic browser update and service worker recovery", "files": ["AGENTS.md", "AUTONOMOUS-RECOVERY-PROTOCOL.md", "src/shared/updater.js", "scripts/build-sw.mjs", "tests/e2e/auto-update.mjs", "tests/e2e/smoke.mjs", "tests/unit/image-pipeline.test.mjs"], "verification": ["node", "--test", "tests/unit/image-pipeline.test.mjs"]}
+  ]
+}

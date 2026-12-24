@@ -1,0 +1,26 @@
+# Advisory examples only. Arena Agent Mode does not expose a model-routing API
+# to repository code; no model is selected or guaranteed by this file.
+routing_enabled: false
+provider_api_available: false
+routes:
+  simple:
+    tier: fast-low-cost
+    use_when: "Small, reversible, well-specified edits with clear tests"
+    require_quality_gate: true
+  standard:
+    tier: balanced
+    use_when: "Routine multi-file implementation or debugging"
+    require_quality_gate: true
+  complex:
+    tier: high-reasoning
+    use_when: "Cross-cutting architecture, ambiguous failures, or difficult tradeoffs"
+    require_quality_gate: true
+  sensitive:
+    tier: policy/security-sensitive
+    use_when: "Identity, access, security, privacy, money, or destructive changes"
+    require_independent_verification: true
+constraints:
+  - "Pick only from models/runtime capabilities actually exposed by the host."
+  - "Do not infer model identity, token pricing, or context length."
+  - "Route based on quality, latency, cost and context telemetry when available."
+  - "A cheaper tier is not automatically acceptable for a simple task."

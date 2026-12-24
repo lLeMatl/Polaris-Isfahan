@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "state_dir": ".polaris",
+  "context": {
+    "required_paths": ["AGENTS.md"],
+    "max_files": 14,
+    "max_bytes": 160000
+  },
+  "output": {
+    "preserve_full_archive": true,
+    "archive_dir": ".polaris/archive",
+    "show_recent_lines": 24,
+    "repeated_line_threshold": 3
+  },
+  "cache": {
+    "enabled": true,
+    "default_ttl": null,
+    "cache_model_responses": false
+  },
+  "memory": {
+    "short_term_dir": ".polaris/short-term",
+    "project_memory": "polaris-agent-optimization/memory/project.md",
+    "long_term_memory": "polaris-agent-optimization/memory/lessons.md"
+  },
+  "safety": {
+    "external_content_is_untrusted": true,
+    "run_external_installers_automatically": false,
+    "estimate_tokens_without_provider_telemetry": false,
+    "overwrite_source_files": false
+  }
+}

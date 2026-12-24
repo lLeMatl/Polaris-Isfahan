@@ -1,0 +1,12 @@
+/* Cascade order is intentional: later polish patches override earlier feature rules. */
+@import "./00-fonts-tokens.css";
+@import "./01-shell-controls.css";
+@import "./02-home.css";
+@import "./03-city-map.css";
+@import "./04-base.css";
+@import "./05-battle-lobby.css";
+@import "./06-community-modals-onboarding.css";
+@import "./07-combat-session.css";
+@import "./08-responsive-overrides.css";
+@import "./09-partner-hub.css";
+@import "./10-digital-menu-polish.css";

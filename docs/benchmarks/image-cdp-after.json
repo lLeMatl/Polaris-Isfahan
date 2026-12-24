@@ -1,0 +1,364 @@
+{
+  "home-cold": {
+    "screenReadyMs": 1979,
+    "settledMs": 2767,
+    "imageRequests": 12,
+    "imageWireBytes": 79649,
+    "oversizedImages": [],
+    "images": [
+      {
+        "file": "k+Z+cASAAoEGAA2FTIKFkAAAQABdVCh2A==",
+        "bytes": 0,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "svg%3E",
+        "bytes": 0,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "art-hero-192w-b35cc376.avif",
+        "bytes": 9253,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "art-chest-192w-69ae45a6.avif",
+        "bytes": 7374,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "art-p-sio-384w-fb3ab682.avif",
+        "bytes": 9933,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "art-trophy-192w-b9a110a4.avif",
+        "bytes": 8203,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "art-p-imam-192w-d28a69fa.avif",
+        "bytes": 4321,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "card-golem-250w-6ffb2846.avif",
+        "bytes": 11984,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "card-archer-200w-a3cbfc7e.avif",
+        "bytes": 8576,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "card-mage-226w-5f6dab90.avif",
+        "bytes": 10031,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "art-p-sio-192w-f49bc60c.avif",
+        "bytes": 6003,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "art-p-chehel-192w-8217aed7.avif",
+        "bytes": 3971,
+        "status": 200,
+        "error": null
+      }
+    ],
+    "webVitals": {
+      "lcpMs": 1732,
+      "cls": 0.00034,
+      "fcpMs": 1084
+    }
+  },
+  "city": {
+    "screenReadyMs": 1077,
+    "settledMs": 1077,
+    "imageRequests": 1,
+    "imageWireBytes": 149337,
+    "oversizedImages": [],
+    "images": [
+      {
+        "file": "art-map-768w-a560734f.avif",
+        "bytes": 149337,
+        "status": 200,
+        "error": null
+      }
+    ]
+  },
+  "base": {
+    "screenReadyMs": 277,
+    "settledMs": 278,
+    "imageRequests": 12,
+    "imageWireBytes": 82798,
+    "oversizedImages": [],
+    "images": [
+      {
+        "file": "art-tree-96w-b690bfe4.webp",
+        "bytes": 6116,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "bld-tower-1-384w-be5209e7.avif",
+        "bytes": 6867,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "bld-fountain-1-192w-3a4bdb77.avif",
+        "bytes": 5140,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "bld-vault-1-192w-5fb31d8d.avif",
+        "bytes": 4523,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "bld-mine-1-192w-1907adbb.avif",
+        "bytes": 5616,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "bld-th-1-384w-1e97199e.avif",
+        "bytes": 10509,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "bld-bazaar-1-384w-b469406e.avif",
+        "bytes": 12749,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "bld-camp-1-384w-3b26a892.avif",
+        "bytes": 12482,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "bld-th-1-192w-f926a20f.avif",
+        "bytes": 4564,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "bld-camp-1-192w-afe81563.avif",
+        "bytes": 5208,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "bld-tower-1-192w-51a5a2ef.avif",
+        "bytes": 3419,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "bld-bazaar-1-192w-8a7c416a.avif",
+        "bytes": 5605,
+        "status": 200,
+        "error": null
+      }
+    ]
+  },
+  "battle": {
+    "screenReadyMs": 825,
+    "settledMs": 825,
+    "imageRequests": 7,
+    "imageWireBytes": 48062,
+    "oversizedImages": [],
+    "images": [
+      {
+        "file": "art-th-192w-e6b80ec5.avif",
+        "bytes": 5759,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "chop-card-117w-2136c0f1.avif",
+        "bytes": 7378,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "card-guard-192w-9255c0ab.avif",
+        "bytes": 8470,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "card-meteor-192w-3565b5b5.avif",
+        "bytes": 5211,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "card-ballista-192w-1411684a.avif",
+        "bytes": 6516,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "card-scouts-192w-e0b0b26f.avif",
+        "bytes": 6914,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "card-frost-192w-bbd3630c.avif",
+        "bytes": 7814,
+        "status": 200,
+        "error": null
+      }
+    ]
+  },
+  "menu": {
+    "screenReadyMs": 249,
+    "settledMs": 250,
+    "imageRequests": 1,
+    "imageWireBytes": 5613,
+    "oversizedImages": [],
+    "images": [
+      {
+        "file": "art-p-bazaar-192w-0d95f80d.avif",
+        "bytes": 5613,
+        "status": 200,
+        "error": null
+      }
+    ]
+  },
+  "digitalMenu": {
+    "screenReadyMs": 506,
+    "settledMs": 507,
+    "imageRequests": 1,
+    "imageWireBytes": 18809,
+    "oversizedImages": [],
+    "images": [
+      {
+        "file": "art-p-bazaar-420w-dcd882e7.avif",
+        "bytes": 18809,
+        "status": 200,
+        "error": null
+      }
+    ]
+  },
+  "chop": {
+    "screenReadyMs": 795,
+    "settledMs": 8797,
+    "imageRequests": 6,
+    "imageWireBytes": 45419,
+    "oversizedImages": [],
+    "images": [
+      {
+        "file": "k+Z+cASAAoEGAA2FTIKFkAAAQABdVCh2A==",
+        "bytes": 0,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "svg-chop-tree-0f550854.svg",
+        "bytes": 3716,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "svg-chop-sun-7968b2a7.svg",
+        "bytes": 617,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "svg-chop-moon-cloud-0d7e3927.svg",
+        "bytes": 950,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "chop-kick-384w-7eb7df7f.avif",
+        "bytes": 21562,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "chop-man-384w-312751c2.avif",
+        "bytes": 18574,
+        "status": 200,
+        "error": null
+      }
+    ]
+  },
+  "arena-start": {
+    "screenReadyMs": 1207,
+    "settledMs": 1207,
+    "imageRequests": 6,
+    "imageWireBytes": 106748,
+    "oversizedImages": [],
+    "images": [
+      {
+        "file": "card-arena-848w-48c88626.avif",
+        "bytes": 67477,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "card-mage-192w-16623af4.avif",
+        "bytes": 9925,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "card-archer-192w-8f4c970f.avif",
+        "bytes": 9020,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "card-golem-192w-a4ca0b26.avif",
+        "bytes": 8600,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "ruin-watchtower-192w-e2935eee.avif",
+        "bytes": 5486,
+        "status": 200,
+        "error": null
+      },
+      {
+        "file": "ruin-ruler-hall-192w-a2d5bf4f.avif",
+        "bytes": 6240,
+        "status": 200,
+        "error": null
+      }
+    ]
+  },
+  "summary": {
+    "totalImageRequests": 46,
+    "totalImageWireBytes": 536435,
+    "totalImageWireKiB": 523.9,
+    "totalOversizedChecks": 0,
+    "failedImages": 0,
+    "pageErrors": [],
+    "distSha256": "804ed8610f72"
+  }
+}
